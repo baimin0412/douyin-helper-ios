@@ -1,0 +1,4 @@
+name: Runner Check
+on:/n  workflow_dispatch:/njobs:/n  linux_test:/n    runs-on: ubuntu-latest
+    steps:/n      - name: hello
+        run: echo hello-from-ubuntu
